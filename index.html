@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>条次公公袭来了</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: #f4f4f4; padding: 20px; font-family: sans-serif; }
+
+        /* Flex 布局 */
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            align-items: flex-start; /* 关键：防止高度自动拉伸对齐 */
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: relative; /* 为遮罩定位 */
+            
+            /* 手机端：100% 宽度 */
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+
+        /* PC端：三列布局 */
+        @media (min-width: 768px) {
+            .card {
+                flex: 0 0 calc(33.333% - 10px);
+                max-width: calc(33.333% - 10px);
+            }
+        }
+
+        /* 图片容器 */
+        .img-wrapper {
+            position: relative;
+            width: 100%;
+            /* 不需要设置 height，让图片撑开 */
+        }
+
+        /* 真正的图片 */
+        .real-img {
+            width: 100%;       /* 宽度撑满卡片 */
+            height: auto;      /* 高度自适应！ */
+            display: block;    /* 消除底部微小空隙 */
+            
+            /* 关键防下载技术：禁止鼠标与图片交互 */
+            pointer-events: none; 
+            -webkit-user-select: none; /* 禁止选中 */
+            user-select: none;
+        }
+
+        /* 透明遮罩层：双重保险 */
+        .overlay-shield {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 20; /* 盖在图片上面 */
+            background: rgba(0,0,0,0);
+        }
+
+        .card-content { padding: 10px; }
+    </style>
+</head>
+<body oncontextmenu="return false;">
+    <h1>原作地址：https://www.pixiv.net/artworks/137919473</h1>
+    <p>各种原因禁用了汉化下载，下载原图请↑。请不要在外网传播</p>
+
+    <div class="gallery-container">
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09ae5ffc.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09ae605e.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09b062f3.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09b0232e.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09b0a020.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09b03dc9.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09b06a1c.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff5e7dc1e9.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09c034e3.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09c50eeb.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09c702ad.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09c62487.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09c9ab59.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09ca64c8.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09cc7938.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09d03ced.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09d134e6.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09d5091a.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09d607a9.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09d8f8f8.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09d9f214.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09dca074.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09e1b661.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09e2d49b.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrapper">
+                <img src="https://bu.dusays.com/2025/12/15/693ff09e43acf.png" class="real-img">
+                <div class="overlay-shield"></div>
+            </div>
+        </div>
+        
+
+
+    </div>
+
+    <script>
+        // 再次强制禁止拖拽
+        document.addEventListener('dragstart', function(event) {
+            event.preventDefault();
+        });
+    </script>
+</body>
+</html>
